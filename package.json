@@ -1,0 +1,7 @@
+{
+  "name": "bilingual-staging",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
